@@ -1,0 +1,444 @@
+
+
+@media screen and (max-width: 575px) {
+    
+   
+    #Mymenu ul li a {
+        padding: 8px 0; 
+        font-size: 16px;
+        text-align: center;
+        line-height: normal;
+        border-bottom: none !important;
+    }
+    #Mymenu ul li a.active,
+    #Mymenu ul li a:hover {
+        border-bottom: none !important; 
+    }
+    
+    
+    #banner {
+        padding: 30px 0 60px; 
+    }
+    
+    
+    #banner .container .row > div {
+        width: 100%; 
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    
+    #banner .bannerimg {
+       
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    #banner .bannerimg img {
+        max-width: 200px;
+        height: auto;
+    }
+
+    
+    #banner .bannertxt h5 {
+        font-size: 18px;
+        
+    }
+    #banner .bannertxt h2 {
+        font-size: 40px;
+    }
+    #banner .bannertxt p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    
+    #banner .btn, #banner .two-btn {
+        display: block;
+        width: 90%;
+        height: 50px;
+        margin: 10px auto;
+        font-size: 16px;
+        padding: 5px 10px;
+    }
+    
+   
+    .social-icons {
+        text-align: center;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    .social-icons p {
+        display: block;
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+    .social-icons img {
+        width: 24px;
+    }
+
+
+   
+    #about .container .row > div {
+        width: 100%;
+    }
+    #about .atext {
+        padding: 20px 15px; 
+        text-align: center;
+    }
+    #about .atext h2 {
+        font-size: 36px;
+    }
+    #about .atext p {
+        font-size: 16px;
+    }
+    #about .aimage {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    #about .aimage img {
+        max-width: 80%;
+        height: auto;
+    }
+    #about .shape {
+        display: none; 
+    }
+
+   
+    #quality {
+        padding: 50px 0; 
+    }
+    
+    #quality .col-md-4 {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .feature-card {
+        width: 100%;
+        height: auto;
+        padding: 40px 20px;
+        margin: 0 auto;
+    }
+    .card-title {
+        font-size: 20px;
+    }
+    .card-text {
+        font-size: 15px;
+    }
+
+   
+    #service .container .row > div,
+    #help .container .row > div,
+    #experience .container .row > div,
+    #expert .container .row > div {
+        width: 100%;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    #expert a{
+      margin-top: 30px;
+    }
+
+   
+    #service .stext {
+        order: 1;
+        padding-top: 30px;
+        text-align: center;
+    }
+    #service .simage {
+        order: 2;
+        padding-top: 20px;
+        text-align: center;
+    }
+    #service .stext h2 {
+        font-size: 36px;
+        padding-top: 0;
+        padding-bottom: 15px;
+    }
+    #service .stext p {
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+    
+   
+    #help {
+        padding: 50px 0;
+    }
+    #help .htext {
+        order: 1;
+        text-align: left; 
+        margin-bottom: 30px;
+    }
+    #help .himage {
+        order: 2;
+    }
+    #help .htext h2 {
+        font-size: 36px;
+        text-align: left;
+    }
+    #help .htext p {
+        font-size: 16px;
+        text-align: left;
+        margin-left: 0;
+    }
+    #help .website {
+        width: 100%;
+        margin-left: 0;
+        padding: 10px;
+        height: auto;
+    }
+    #help .website p, #help .website h3 {
+        margin-left: 5px;
+    }
+   
+    .htext .one, .htext .two {
+        display: block;
+        font-size: 30px;
+        margin-left: 0;
+        padding-left: 0;
+    }
+    .htext pre {
+        white-space: normal;
+        margin-left: 0;
+        line-height: 1.5;
+        font-size: 16px;
+    }
+
+   
+    #experience {
+        padding: 50px 0;
+    }
+    #experience h1 {
+        font-size: 36px;
+        margin-bottom: 50px;
+        margin-right: 0;
+        text-align: left;
+    }
+    #experience .eimage {
+        order: 2;
+        text-align: center;
+    }
+    #experience .etext {
+        order: 1;
+        margin-bottom: 30px;
+    }
+    #experience img {
+       
+        display: none; 
+    }
+    .design {
+        margin-left: 0;
+        padding-bottom: 30px;
+    }
+    .employ {
+        text-align: left;
+    }
+
+   
+    #expert {
+        padding: 50px 0;
+    }
+    #expert .xtext h2 {
+        font-size: 36px;
+    }
+    #expert .xtext p {
+        font-size: 16px;
+    }
+    .xskill span a {
+        margin-left: 0;
+        display: block;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .xskill a[btntwo] {
+        margin-left: 0;
+        display: block;
+        text-align: center;
+    }
+    
+    .xskill p {
+        margin-left: 15px;
+    }
+    .progress {
+        margin-left: 15px;
+        width: calc(100% - 30px);
+    }
+    
+    
+    #method {
+        padding-top: 50px;
+    }
+    #method h2 {
+        font-size: 36px;
+    }
+    
+    #method .cd, #method .ux, #method .web {
+        width: 90%;
+        margin: 20px auto;
+        height: auto;
+        padding: 30px;
+    }
+    
+    
+    #client h2 {
+        padding-top: 30px;
+        font-size: 36px;
+        text-align: center;
+    }
+    #client .hed {
+        text-align: center;
+        font-size: 16px;
+    }
+    #client .container .row > div {
+        width: 100%;
+        text-align: center;
+    }
+    #client .ctext {
+        order: 1;
+        padding-left: 15px;
+    }
+    #client .cimage {
+        order: 2;
+    }
+    #client img {
+        padding-top: 30px;
+        max-width: 90%;
+        height: auto;
+    }
+    #client .ctext p {
+        margin-top: 30px;
+        font-size: 16px;
+    }
+
+   
+    #blog {
+        padding: 50px 15px;
+    }
+    #blog h2 {
+        padding: 0 0 30px 0;
+        font-size: 36px;
+        text-align: left;
+    }
+    
+    #blog .container .row > div {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+   
+    #blog .bimg1, #blog .btxt1, #blog .bimg2, #blog .btxt2 {
+        width: 100%;
+        display: flex; /* ছবি এবং টেক্সট পাশাপাশি রাখার চেষ্টা */
+        align-items: center;
+    }
+   
+    #blog .bimg3, #blog .bimg4, #blog .btxt3, #blog .btxt4 {
+        display: none; 
+    }
+    #blog .bimg1 img, #blog .bimg2 img {
+        width: 100px; 
+        height: auto;
+        margin-right: 10px;
+    }
+    #blog .btxt1, #blog .btxt2 {
+        display: block;
+        padding-left: 15px;
+    }
+    #blog h3 {
+        padding-top: 5px;
+        padding-bottom: 5px;
+        font-size: 16px;
+    }
+    #blog span.date, #blog span.nam {
+        margin-left: 0;
+    }
+
+    
+    #inbox {
+        width: 90%;
+        margin: 50px auto;
+        height: auto;
+        padding-bottom: 30px;
+    }
+    #inbox .container .row > div {
+        width: 100%;
+        text-align: center;
+    }
+    #inbox .itxt {
+        order: 1;
+        padding-bottom: 20px;
+    }
+    #inbox .ibtn {
+        order: 2;
+    }
+    
+    #inbox h3, #inbox h2, #inbox h4 {
+        padding-left: 0;
+        text-align: center;
+    }
+    #inbox h2 {
+        font-size: 28px;
+    }
+    #inbox h3, #inbox h4 {
+        font-size: 16px;
+    }
+    
+    
+    #inbox .ibtn {
+        display: flex;
+        justify-content: center;
+        padding: 0 10px;
+    }
+    .email-input {
+        width: 70%;
+        height: 50px;
+        margin-top: 0;
+        padding: 10px 15px;
+        font-size: 16px;
+    }
+    #inbox a {
+        width: 30%;
+        height: 50px;
+        padding: 10px;
+        font-size: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    
+    #last {
+        height: auto;
+        padding: 50px 0;
+    }
+    #last .container .row > div {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    .llogo img {
+        padding-top: 0;
+        width: 150px;
+    }
+    .ltxt h2 {
+        padding-top: 0;
+        font-size: 28px;
+    }
+    .ltxt .par {
+        text-align: center;
+    }
+    .lbn {
+        margin: 0 auto;
+        display: block;
+    }
+    .lbtn {
+        padding-top: 0;
+        text-align: center;
+    }
+    .lbtn p {
+        display: block;
+        margin-top: 20px;
+        margin-left: 0;
+    }
+    .lbtn img {
+        width: 30px;
+    }
+}
